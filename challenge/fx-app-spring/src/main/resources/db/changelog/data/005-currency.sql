@@ -1,0 +1,1 @@
+﻿INSERT INTO currency VALUES ('USD','US Dollar','$'),('EUR','Euro',CONVERT(0xE282AC USING utf8mb4)),('GBP','Pound Sterling',CONVERT(0xC2A3 USING utf8mb4)),('JPY','Japanese Yen',CONVERT(0xC2A5 USING utf8mb4)),('CHF','Swiss Franc','Fr'),('AUD','Australian Dollar','A$'),('CAD','Canadian Dollar','C$'),('SGD','Singapore Dollar','S$');
